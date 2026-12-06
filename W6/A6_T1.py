@@ -9,5 +9,4 @@ def main() -> None:
     print('#### END "{}" ####'.format(filename))
     print("Program ending.")
     return None
-
 main()
