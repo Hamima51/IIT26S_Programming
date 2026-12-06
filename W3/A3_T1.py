@@ -1,6 +1,5 @@
 print("Program starting.")
 print("Insert two integers.")
-
 first = int(input("Insert first integer: "))
 second = int(input("Insert second integer: "))
 
