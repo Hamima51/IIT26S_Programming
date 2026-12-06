@@ -1,7 +1,6 @@
 
 print("Program starting.")
 print()
-
 start = int(input("Insert starting value: "))
 stop = int(input("Insert stopping value: "))
 
