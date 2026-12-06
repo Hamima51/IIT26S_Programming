@@ -3,5 +3,4 @@ def main() -> None:
     print("Hello from main function!")
     print("Program ending.")
     return None
-
 main()
