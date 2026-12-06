@@ -34,5 +34,4 @@ def main() -> None:
     values.clear()
     print("Program ending.")
     return None
-
 main()
