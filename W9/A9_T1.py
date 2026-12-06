@@ -14,5 +14,4 @@ def main() -> None:
     print("Final sum is {:.2f}".format(total))
     print("Program ending.")
     return None
-
 main()
