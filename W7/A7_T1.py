@@ -18,7 +18,6 @@ def displayIntegers(PIntegers: list[int]) -> None:
         print("- Index {} => Ordinal {} => Integer {}".format(index, index + 1, PIntegers[index]))
     return None
 
-
 def main() -> None:
     print("Program starting.")
     integers: list[int] = []
