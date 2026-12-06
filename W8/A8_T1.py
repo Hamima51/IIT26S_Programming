@@ -44,5 +44,4 @@ def main() -> None:
             print("Unknown option!")
     print("Program ending.")
     return None
-
 main()
